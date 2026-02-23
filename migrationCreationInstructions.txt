@@ -1,0 +1,11 @@
+﻿To verify the Migrations, run the following SQL Query:
+SELECT * FROM VersionInfo
+
+Go to the Package Manager Console
+>> Add-FluentMigration {TypeYourMigrationNameHereSuffixedWith"Migration"}
+
+ex:
+
+PM> Add-FluentMigration CreateDatabaseMigration
+
+https://github.com/ritterim/fluentmigrator-generator
